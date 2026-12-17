@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rubab Botanix">
+  <rect width="64" height="64" fill="#F3FADC" />
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#7EA345" stroke-width="1.5" />
+  <text x="32" y="39" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="1" fill="#000000">RB</text>
+</svg>
